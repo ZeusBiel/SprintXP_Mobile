@@ -1,5 +1,9 @@
 # Firebase Authentication with React Native + Expo 🔥
 
+npm i
+npx expo prebuild
+npx expo run
+
 Este é um projeto de demonstração que integra **React Native**, **Expo** e **Firebase** para implementar um sistema completo de autenticação.
 
 ## 🚀 Tecnologias Utilizadas

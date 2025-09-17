@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "com.firebase.initial",
-    "slug": "firebase-initial",
+    "name": "br.com.firebase_initial",
+    "slug": "firebase_initial",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -11,7 +11,7 @@
     "ios": {
       "supportsTablet": true,
       "googleServicesFile": "./GoogleService-Info.plist",
-      "bundleIdentifier": "com.firebase.initial"
+      "bundleIdentifier": "br.com.firebase_initial"
     },
     "android": {
       "adaptiveIcon": {
@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "googleServicesFile": "./google-services.json",
-      "package": "com.firebase.initial"
+      "package": "br.com.firebase_initial"
     },
     "web": {
       "bundler": "metro",
